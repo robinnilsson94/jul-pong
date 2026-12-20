@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="ball" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#fecdd3"/>
+      <stop offset="40%" stop-color="#e11d48"/>
+      <stop offset="85%" stop-color="#881337"/>
+      <stop offset="100%" stop-color="#4c0519"/>
+    </radialGradient>
+    <linearGradient id="cap" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#92400e"/>
+      <stop offset="40%" stop-color="#fef08a"/>
+      <stop offset="70%" stop-color="#eab308"/>
+      <stop offset="100%" stop-color="#78350f"/>
+    </linearGradient>
+  </defs>
+  <!-- Hanging ring -->
+  <circle cx="32" cy="8.5" r="4.5" fill="none" stroke="#fde68a" stroke-width="2.6"/>
+  <!-- Gold crown cap -->
+  <rect x="24" y="11" width="16" height="8" rx="2.5" fill="url(#cap)" stroke="#fef9c3" stroke-width="1"/>
+  <!-- Main Christmas bauble -->
+  <circle cx="32" cy="39" r="22" fill="url(#ball)"/>
+  <!-- Golden decorative wave -->
+  <path d="M11 39 Q17 33 23 39 T35 39 T47 39 T53 39" fill="none" stroke="#fde68a" stroke-width="2.4" stroke-linecap="round" opacity="0.85"/>
+  <!-- Small gold sparkles -->
+  <circle cx="22" cy="48" r="1.8" fill="#fde68a"/>
+  <circle cx="32" cy="49" r="2.1" fill="#fde68a"/>
+  <circle cx="42" cy="48" r="1.8" fill="#fde68a"/>
+  <!-- Glossy specular highlight -->
+  <ellipse cx="23" cy="29" rx="6" ry="3.4" transform="rotate(-35 23 29)" fill="#ffffff" opacity="0.78"/>
+  <circle cx="28" cy="23.5" r="1.6" fill="#ffffff" opacity="0.9"/>
+</svg>
